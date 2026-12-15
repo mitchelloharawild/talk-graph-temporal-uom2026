@@ -14,6 +14,15 @@ filters:
   - custom-callouts
 callout-appearance: simple
 bibliography: citations.bib
+pagetitle: "Graphs for forecasting many related time series"
+date: 2026-10-23
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "University of Melbourne Econometrics Seminar Series"
+  event-place: "Melbourne, Australia"
+  genre: "Seminar"
+slides-hub:
+  slug: UoM2026
 ---
 
 ```{r}
