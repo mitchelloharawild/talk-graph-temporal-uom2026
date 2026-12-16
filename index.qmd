@@ -21,7 +21,8 @@ citation:
   event-title: "University of Melbourne Econometrics Seminar Series"
   event-place: "Melbourne, Australia"
   genre: "Seminar"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: UoM2026
 ---
 
